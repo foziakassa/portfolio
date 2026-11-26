@@ -2,7 +2,7 @@ import React from "react";
 import ItemLayout from "./ItemLayout";
 import Link from "next/link";
 import Education from "./education";
-import { Expriance } from "./experiance";
+import { Expriance, Expriance1 } from "./experiance";
 import { Expriance2 } from "./experiance";
 import { Expriance3 } from "./experiance";
 
@@ -66,7 +66,11 @@ const AboutDetails = () => {
         >
           <Expriance />
         </ItemLayout>
-
+        <ItemLayout
+          className={" col-span-full xs:col-span-6 lg:col-span-4 text-accent"}
+        >
+          <Expriance1 />
+        </ItemLayout>
         <ItemLayout
           className={" col-span-full xs:col-span-6 lg:col-span-4 text-accent"}
         >

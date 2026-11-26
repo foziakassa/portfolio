@@ -73,7 +73,7 @@ export function Expriance() {
   return (
     <div className="">
       <p className="font-semibold w-full text-left text-2xl 
-        sm:text-2xl"> Augest/2025-May/2026<br />
+        sm:text-2xl"> June/2026 to current <br />
         <sub className="font-light 
           text-xl sm:text-sm md:text-lg text-gray-200 ">
           {/* {data.data[1].description} */}
