@@ -22,10 +22,10 @@ const AboutDetails = () => {
           </h2>
 
           <p className="font-light text-xl sm:text-sm md:text-lg text-gray-200">
-            Software Engineer with experience building mobile applications and  dynamic, responsive web
-            applications using Next.js, React.js, Flutter,
-            Angular, Express.js, PostgreSQL and Node.js. Skilled in JavaScript,
-            Dart, and TypeScript, with a strong focus on delivering
+            Software Engineer with experience building mobile applications and
+            dynamic, responsive web applications using Next.js, React.js,
+            Flutter, Angular, Express.js, PostgreSQL and Node.js. Skilled in
+            JavaScript, Dart, and TypeScript, with a strong focus on delivering
             high-quality, maintainable code.
           </p>
 
@@ -33,8 +33,7 @@ const AboutDetails = () => {
             Passionate about learning and contributing to collaborative teams.
             Experienced in building modern web and mobile applications with a
             strong focus on clean, maintainable code and responsive design.
-            Always eager to explore new technologies and help shape the future
-           .
+            Always eager to explore new technologies and help shape the future .
           </p>
         </ItemLayout>
 
@@ -42,7 +41,7 @@ const AboutDetails = () => {
           className={" col-span-full xs:col-span-6 lg:col-span-4 text-accent"}
         >
           <p className="font-semibold w-full text-left text-2xl sm:text-5xl">
-            3+ <sub className="font-semibold text-base">clients</sub>
+            5+ <sub className="font-semibold text-base">clients</sub>
           </p>
         </ItemLayout>
 
@@ -50,8 +49,7 @@ const AboutDetails = () => {
           className={"col-span-full xs:col-span-6 lg:col-span-4 text-accent"}
         >
           <p className="font-semibold w-full text-left text-2xl sm:text-5xl">
-            1+{" "}
-            <sub className="font-semibold text-base">years of experience</sub>
+            2 <sub className="font-semibold text-base">years of experience</sub>
           </p>
         </ItemLayout>
         {/* <ItemLayout className={'col-span-full text-accent '}>
