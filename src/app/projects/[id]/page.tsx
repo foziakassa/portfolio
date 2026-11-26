@@ -13,9 +13,9 @@ const mockData = {
       id: 1,
       title: "emebet Job",
       description: "Contributed to the development of emebet, a job matching my role was as a mobile application developer and maintaining admin dashborsed, under Vintage Technologies.",
-       skillgained :"In addition to facing real-world project problems and enhancing my mobile application development skills through this project, I gained new skills such as Ethiopia National ID integration, handling WebViews in a mobile app using a plugin, understanding how job-matching platforms work, gaining knowledge of Flutter Web applications, and implementing payment integration and Mandate concept." , 
+      skillgained: "In addition to facing real-world project problems and enhancing my mobile application development skills through this project, I gained new skills such as Ethiopia National ID integration, handling WebViews in a mobile app using a plugin, understanding how job-matching platforms work, gaining knowledge of Flutter Web applications, and implementing payment integration and Mandate concept.",
       technologyUsed: "Flutter, React.js",
-      link: "",
+      link: "https://play.google.com/store/apps/details?id=com.vintechplc.emebet",
 
       // link: "",
       from: "2025-8-20",
@@ -27,37 +27,37 @@ const mockData = {
       title: "Linq transport",
       description: "At Vintage Technologies, I participated in Linq transport solution — a driver app, an internal admin dashboard, and a separate dashboard for transport companies. This project gave me end-to-end experience in both mobile and web platforms for a real-world logistics ecosystem",
       technologyUsed: "Flutter, React.js",
-       skillgained :" I learned how transport companies work—the overall logic and key concepts—and became familiar with the processes.I also gained new implementation techniques for background driver location tracking, including how to manage it on Android and iOS." , 
+      skillgained: " I learned how transport companies work—the overall logic and key concepts—and became familiar with the processes.I also gained new implementation techniques for background driver location tracking, including how to manage it on Android and iOS.",
 
 
-      link: "",
-     from: "2025-8-20",
+      link: "https://play.google.com/store/apps/details?id=co.linqsolutions.driver",
+      from: "2025-8-20",
       to: "2026-5-14",
     },
     {
       id: 3,
       title: "kabba transport",
       description: "At Vintage Technologies, I participated in building the Kabba transport system — a passanger app and an administrative dashboard. This project gave me hands-on experience in developing solutions for a real-world transport platform.",
-     skillgained :" I learned how transport companies work—the overall logic and key concepts—and became familiar with the processes.I also gained new implementation techniques for background driver location tracking, including how to manage it on Android and iOS." , 
+      skillgained: " I learned how transport companies work—the overall logic and key concepts—and became familiar with the processes.I also gained new implementation techniques for background driver location tracking, including how to manage it on Android and iOS.",
 
 
       technologyUsed: "Flutter, React.js",
-      link: "",
-     from: "2025-8-20",
+      link: "https://play.google.com/store/apps/dev?id=4921124017528912905",
+      from: "2025-8-20",
       to: "2026-5-14",
     },
     {
       id: 4,
       title: "tuteapp",
       description: "I contributed to tuteapp, an educational social media app under Vintage Technologies, where I helped build features for user interaction, content sharing, and community learning — bridging the gap between education and social connectivity.",
-       skillgained :"I learned how to implement real-time chat for social media platforms and identified a market gap in connecting students with their parents, teachers, and schools. I also utilized deep linking and Firebase integration for push notifications. " , 
+      skillgained: "I learned how to implement real-time chat for social media platforms and identified a market gap in connecting students with their parents, teachers, and schools. I also utilized deep linking and Firebase integration for push notifications. ",
 
       technologyUsed: "Flutter",
       link: "",
       from: "2025-8-20",
       to: "2026-5-14",
     },
-   
+
     {
       id: 5,
       title: "Comercial Website",
@@ -73,7 +73,7 @@ const mockData = {
       description: "We built a web-based platform (ልዋጭ) that allows users to swap, sell, and post products and services — enabling people to exchange what they have for what they need through listings, search filters, and user interaction tools.",
       technologyUsed: "Next.js, Node.js",
       link: "https://lwie-platform-foziakassas-projects.vercel.app/",
-       skillgained :"A great opportunity to learn Next.js and express my role in backend development and API integration. I deep-dived into Next.js and Node.js, gained familiarity with database hosting on Render, handled API and website deployment on Vercel, and integrated Chapa payment gateway." , 
+      skillgained: "A great opportunity to learn Next.js and express my role in backend development and API integration. I deep-dived into Next.js and Node.js, gained familiarity with database hosting on Render, handled API and website deployment on Vercel, and integrated Chapa payment gateway.",
 
       from: "2024-3-10",
     },
@@ -83,7 +83,7 @@ const mockData = {
       description: "We built a user-friendly dashboard to manage and track swaps, sales, charity, and advertisements on LWIE — providing centralized control over listings, transactions, donations, and ad performance",
       technologyUsed: "Next.js, Node.js",
       link: "https://lwiedashboard.vercel.app/login",
-             skillgained :"A great opportunity to learn Next.js and express my role in backend development and API integration. I deep-dived into Next.js and Node.js, gained familiarity with database hosting on Render, handled API and website deployment on Vercel, and integrated Chapa payment gateway." , 
+      skillgained: "A great opportunity to learn Next.js and express my role in backend development and API integration. I deep-dived into Next.js and Node.js, gained familiarity with database hosting on Render, handled API and website deployment on Vercel, and integrated Chapa payment gateway.",
 
 
       from: "2024-03-01",
@@ -106,7 +106,7 @@ const mockData = {
 
       from: "2024-01-01",
     },
-   
+
     {
       id: 10,
       title: "Ethiopian Calander",
@@ -153,104 +153,104 @@ export default function ProjectDetail({ params }: ProjectPageProps) {
         sizes="100vw"
       />
       <main className="flex min-h-screen flex-col items-center justify-center px-8 xs:px-16 lg:px-32 py-10">
-            <ProjectBtn />
-             <div className="relative z-10 min-h-screen flex items-center justify-center p-4 sm:mx-0 md:mx-36">
-        <div className=" custom-bg
+        <ProjectBtn />
+        <div className="relative z-10 min-h-screen flex items-center justify-center p-4 sm:mx-0 md:mx-36">
+          <div className=" custom-bg
         border border-accent/30 backdrop-blur-md rounded-2xl p-8  ">
-         
 
-          {/* Title */}
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            {project.title}
-          </h1>
 
-          {/* Technologies */}
-          <div className="mb-6">
-            <span className="inline-block bg-amber-600/30 backdrop-blur-sm border border-amber-500 rounded-full px-4 py-1.5 text-sm font-medium text-amber-300">
-              {project.technologyUsed}
-            </span>
-          </div>
+            {/* Title */}
+            <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
+              {project.title}
+            </h1>
 
-          {/* Description */}
-          <div className="mb-6">
-            <h2 className="text-2xl font-semibold text-white mb-2">Description</h2>
-            <p className="text-gray-300 leading-relaxed">
-              {project.description}
-            </p>
-          </div>
-           <div className="mb-6">
-           
-            <p className="text-gray-300 leading-relaxed">
-              {project?.skillgained}
-            </p>
-          </div>
-           {/* my role  */}
-           {/* <div className="mb-6">
+            {/* Technologies */}
+            <div className="mb-6">
+              <span className="inline-block bg-amber-600/30 backdrop-blur-sm border border-amber-500 rounded-full px-4 py-1.5 text-sm font-medium text-amber-300">
+                {project.technologyUsed}
+              </span>
+            </div>
+
+            {/* Description */}
+            <div className="mb-6">
+              <h2 className="text-2xl font-semibold text-white mb-2">Description</h2>
+              <p className="text-gray-300 leading-relaxed">
+                {project.description}
+              </p>
+            </div>
+            <div className="mb-6">
+
+              <p className="text-gray-300 leading-relaxed">
+                {project?.skillgained}
+              </p>
+            </div>
+            {/* my role  */}
+            {/* <div className="mb-6">
             <h2 className="text-2xl font-semibold text-white mb-2">My engagement</h2>
             <p className="text-gray-300 leading-relaxed">
               {project?.myrole}
             </p>
           </div> */}
 
-          {/* Date */}
-          <div className="mb-6">
-            <h2 className="text-2xl font-semibold text-white mb-2">Date</h2>
-            <p className="text-gray-300">
-              {new Date(project.from).toLocaleDateString('en-US', {
-                year: 'numeric',
-                month: 'long',
-                day: 'numeric'
-              })}
-              {project?.to  != null && (
-                <>
-               <span className="text-amber-300" > to </span>
-               {new Date(project?.to).toLocaleDateString('en-US', {
-                
-                year: 'numeric',
-                month: 'long',
-                day: 'numeric'
+            {/* Date */}
+            <div className="mb-6">
+              <h2 className="text-2xl font-semibold text-white mb-2">Date</h2>
+              <p className="text-gray-300">
+                {new Date(project.from).toLocaleDateString('en-US', {
+                  year: 'numeric',
+                  month: 'long',
+                  day: 'numeric'
+                })}
+                {project?.to != null && (
+                  <>
+                    <span className="text-amber-300" > to </span>
+                    {new Date(project?.to).toLocaleDateString('en-US', {
 
-              })}
-              </>
-            )
-            }
-            </p>
-            
-          </div>
+                      year: 'numeric',
+                      month: 'long',
+                      day: 'numeric'
 
-          {/* Live Link */}
-          {project.link ?(
-            <div>
-              <h2 className="text-2xl font-semibold text-white mb-2">Project Link</h2>
-              <a 
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-400 hover:text-blue-300 underline"
-              >
-                {project.link}
-              </a>
-            </div>
-          ) :
-          (
-         <div>
-              {/* <h2 className="text-2xl font-semibold text-white mb-2">Project Link</h2> */}
-              <p 
-             
-                rel="noopener noreferrer"
-                className="text-amber-300 hover:text-amber-200 "
-              >
-              App are live in appstore and playstore
+                    })}
+                  </>
+                )
+                }
               </p>
+
             </div>
-          )
-        }
+
+            {/* Live Link */}
+            {project.link ? (
+              <div>
+                <h2 className="text-2xl font-semibold text-white mb-2">Project Link</h2>
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-blue-400 hover:text-blue-300 underline"
+                >
+                  {project.link}
+                </a>
+              </div>
+            ) :
+              (
+                <div>
+                  {/* <h2 className="text-2xl font-semibold text-white mb-2">Project Link</h2> */}
+                  <p
+
+                    rel="noopener noreferrer"
+                    className="text-amber-300 hover:text-amber-200 "
+                  >
+                    App are live in appstore and playstore
+                  </p>
+                </div>
+              )
+            }
+          </div>
         </div>
-      </div>
-          </main>
-      
+      </main>
+
       {/* Content */}
-     
+
     </>
   );
 }
