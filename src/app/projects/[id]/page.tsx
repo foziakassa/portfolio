@@ -11,8 +11,8 @@ const mockData = {
   data: [
     {
       id: 1,
-      title: "emebet Job",
-      description: "Contributed to the development of emebet, a job matching my role was as a mobile application developer and maintaining admin dashborsed, under Vintage Technologies.",
+      title: "EmeBet Job",
+      description: "Contributed to the development of emebet, a job matching my role was as a mobile application developer and maintaining admin dashboard, under Vintage Technologies.",
       skillgained: "In addition to facing real-world project problems and enhancing my mobile application development skills through this project, I gained new skills such as Ethiopia National ID integration, handling WebViews in a mobile app using a plugin, understanding how job-matching platforms work, gaining knowledge of Flutter Web applications, and implementing payment integration and Mandate concept.",
       technologyUsed: "Flutter, React.js",
       link: "https://play.google.com/store/apps/details?id=com.vintechplc.emebet",
@@ -36,8 +36,8 @@ const mockData = {
     },
     {
       id: 3,
-      title: "kabba transport",
-      description: "At Vintage Technologies, I participated in building the Kabba transport system — a passanger app and an administrative dashboard. This project gave me hands-on experience in developing solutions for a real-world transport platform.",
+      title: "Kabba Transport",
+      description: "At Vintage Technologies, I participated in building the Kabba transport system — a passenger app and an administrative dashboard. This project gave me hands-on experience in developing solutions for a real-world transport platform.",
       skillgained: " I learned how transport companies work—the overall logic and key concepts—and became familiar with the processes.I also gained new implementation techniques for background driver location tracking, including how to manage it on Android and iOS.",
 
 
@@ -48,7 +48,7 @@ const mockData = {
     },
     {
       id: 4,
-      title: "tuteapp",
+      title: "TuteApp",
       description: "I contributed to tuteapp, an educational social media app under Vintage Technologies, where I helped build features for user interaction, content sharing, and community learning — bridging the gap between education and social connectivity.",
       skillgained: "I learned how to implement real-time chat for social media platforms and identified a market gap in connecting students with their parents, teachers, and schools. I also utilized deep linking and Firebase integration for push notifications. ",
 
@@ -60,7 +60,7 @@ const mockData = {
 
     {
       id: 5,
-      title: "Comercial Website",
+      title: "Commercial Website",
       description: "I built a commercial website for a local business to showcase their products and services with a responsive design, product galleries, and easy customer access to business information",
       technologyUsed: "Next.js, Node.js",
 
@@ -109,11 +109,30 @@ const mockData = {
 
     {
       id: 10,
-      title: "Ethiopian Calander",
+      title: "Ethiopian Calendar",
       description: "I built a mobile app for the Ethiopian calendar — featuring date conversion between Ethiopian and Gregorian calendars, holiday listings, and event reminders.",
       technologyUsed: "Flutter",
       link: "https://github.com/foziakassa/ethiopian-calander.git",
       from: "2024-01-01",
+    },
+    {
+      id: 12,
+      title: "Tina Verify",
+      description: "At Zulu Tech, I built the Tina Verify mobile app with Flutter, and worked as a web developer on the Tina dashboard, iCare dashboard and Zemen service dashboard with React.",
+      technologyUsed: "Flutter, React.js",
+      skillgained: "Hands-on experience shipping a production verification app and building data dashboards for real service teams.",
+      link: "https://play.google.com/store/apps/details?id=com.tina.verify",
+      from: "2026-06-01",
+      to: null,
+    },
+    {
+      id: 13,
+      title: "Maraki",
+      description: "At Vintage Technologies, I contributed to the Maraki dating app with Flutter.",
+      technologyUsed: "Flutter",
+      link: "https://play.google.com/store/apps/details?id=com.vintechplc.mymatch",
+      from: "2025-08-20",
+      to: "2026-05-14",
     },
     {
       id: 11,
@@ -240,7 +259,7 @@ export default function ProjectDetail({ params }: ProjectPageProps) {
                     rel="noopener noreferrer"
                     className="text-amber-300 hover:text-amber-200 "
                   >
-                    App are live in appstore and playstore
+                    Apps are live in the App Store and Play Store
                   </p>
                 </div>
               )

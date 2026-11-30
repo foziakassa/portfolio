@@ -19,7 +19,7 @@ Websites:
 export const projectsData = [
   {
     id: 1,
-    name: "Ethiopian Calander",
+    name: "Ethiopian Calendar",
     description: "framework: Flutter language:Dart",
     date: "Oct 29, 2023",
     demoLink: "https://github.com/foziakassa/ethiopian-calander",
@@ -33,38 +33,24 @@ export const projectsData = [
   },
   {
     id: 3,
-    name: "Web:elec maintainance and sales",
-    description: "NextJs , Typscript , tailwind css",
+    name: "Electronics Maintenance and Sales Website",
+    description: "NextJs , TypeScript , tailwind css",
     date: "Jul 9 ,2024",
     demoLink: "https://github.com/foziakassa/google-gemini/tree/master/elecm",
   },
   {
     id: 4,
     name: "Organizational Tree-view ",
-    description: ' Angular , tailwind css , Typscript',
+    description: ' Angular , tailwind css , TypeScript',
     date: " Jul 22, 2023 ",
     demoLink: "https://github.com/foziakassa/angular-tree/tree/master",
   },
   {
     id: 5,
     name: "FreshMan Guidance System",
-    description: "Angular, Tailwind css , Typscript",
+    description: "Angular, Tailwind css , TypeScript",
     date: "Apr 29  2024",
     demoLink: "https://github.com/foziakassa/freshman-guidance-system/tree/master",
-  },
-  {
-    id: 6,
-    name: "JourneyLogger",
-    description: "Log your travels",
-    date: "2022-10-01",
-    demoLink: "https://journeylogger.example.com",
-  },
-  {
-    id: 7,
-    name: "StudyBuddy",
-    description: "Collaborative learning platform",
-    date: "2022-04-18",
-    demoLink: "https://studybuddy.example.com",
   },
   
   

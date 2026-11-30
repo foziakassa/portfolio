@@ -33,7 +33,7 @@ const AboutDetails = () => {
             Passionate about learning and contributing to collaborative teams.
             Experienced in building modern web and mobile applications with a
             strong focus on clean, maintainable code and responsive design.
-            Always eager to explore new technologies and help shape the future .
+            Always eager to explore new technologies and help shape the future.
           </p>
         </ItemLayout>
 
@@ -101,7 +101,7 @@ const AboutDetails = () => {
 
         <ItemLayout className={"col-span-full md:col-span-6 flex-col "}>
           <p className="font-semibold w-full text-accent text-2xl sm:text-2xl">
-            Most Preferd Framework
+            Most Preferred Framework
           </p>
           <img
             className="w-full h-auto"
