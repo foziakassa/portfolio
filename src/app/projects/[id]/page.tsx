@@ -118,9 +118,9 @@ const mockData = {
     {
       id: 12,
       title: "Tina Verify",
-      description: "At Zulu Tech, I built the Tina Verify mobile app with Flutter, and worked as a web developer on the Tina dashboard, iCare dashboard and Zemen service dashboard with React.",
+      description: "At Zulu Tech, I built the Tina Verify mobile app with Flutter",
       technologyUsed: "Flutter, React.js",
-      skillgained: "Hands-on experience shipping a production verification app and building data dashboards for real service teams.",
+      skillgained: "Hands-on experience shipping a production verification app.",
       link: "https://play.google.com/store/apps/details?id=com.tina.verify",
       from: "2026-06-01",
       to: null,
